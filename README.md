@@ -9,7 +9,7 @@ High-dimensional classification with anchor-conditioned TabPFN.
 | shared anchor features | feature views on a frozen TabPFN-3 | TCGA cancer-subtype tasks · 6,537 tumours |
 
 <sub>Published configuration. Evaluated on cancer gene-expression data; other domains have not been evaluated.
-Paper: <i>IEEE Access</i>, 2026 (accepted) · <a href="#citation">citation</a></sub>
+Paper: <i>IEEE Access</i>, vol. 14, pp. 179601–179618, 2026 · <a href="https://doi.org/10.1109/ACCESS.2026.3753860">doi:10.1109/ACCESS.2026.3753860</a> · <a href="#citation">citation</a></sub>
 
 ## Installation
 
@@ -183,7 +183,9 @@ All parameters: [configuration](docs/configuration.md) · worked examples: [exam
              Classification},
   journal = {IEEE Access},
   year    = {2026},
-  note    = {Accepted for publication}
+  volume  = {14},
+  pages   = {179601--179618},
+  doi     = {10.1109/ACCESS.2026.3753860}
 }
 ```
 
